@@ -1,0 +1,9 @@
+{
+  "name": "panggung-tempel-kit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Kit + engine animasi puppet cut-out 2D di atas latar pseudo-3D kampung Indonesia. Aset prosedural orisinal.",
+  "dependencies": { "@napi-rs/canvas": "^0.1.65" },
+  "scripts": { "info": "node engine/render.mjs examples/kambing-juara-kerupuk.mjs --info" }
+}
